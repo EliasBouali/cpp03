@@ -4,13 +4,13 @@
 
 int main()
 {
-    std::cout << "----- ClapTrap tests -----" << std::endl;
+    std::cout << "ClapTrap tests" << std::endl;
     ClapTrap c("Bob");
     c.attack("target");
     c.takeDamage(5);
     c.beRepaired(3);
 
-    std::cout << "\n----- ScavTrap tests -----" << std::endl;
+    std::cout << "\n ScavTrap tests " << std::endl;
     ScavTrap s("Serena");
 
     s.attack("intruder");
@@ -18,6 +18,6 @@ int main()
     s.beRepaired(10);
     s.guardGate();
 
-    std::cout << "\n----- Destruction order -----" << std::endl;
+    std::cout << "\n Destruction order " << std::endl;
     return 0;
 }
